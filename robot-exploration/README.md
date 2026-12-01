@@ -24,3 +24,7 @@
 - [[DP-1/README|DP-1]]
 
 其他条目等从用户提供的完整总纲同步，不预先编造。
+
+## ChatGPT 项目指令
+
+- [CHATGPT_PROJECT_INSTRUCTIONS.md](./CHATGPT_PROJECT_INSTRUCTIONS.md)：将其内容复制到 ChatGPT「机器人探索」项目的 Project instructions，用于约定网页端讨论、归档选择、Git 更新流程和中文 commit 规范。
